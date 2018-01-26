@@ -1,0 +1,16 @@
+What Xsd2Code community edition can do ?
+
+    Plugin integration for vs 2010, 2012, 2013
+    Generate CS, VB code from xsd schema.
+    Generate partial class.
+    Support generic and custom collection (List<T>, ObservableCollection<T>, MyCustomCollection<T>).
+    Support automatic properties when no special get or set is required.
+    Can generate WCF attributes (DataContract/DataMember).
+    Implement INotifyPropertyChanged for enable DataBinding.
+    Generate summary documentation from xsd annotation.
+    Save and load Xml document into isolated file storage for silverlight app.
+    Read an write xml with UTF-8/32, ASCII, Unicode, Default.
+    Save and load from XML file.
+
+*xsd2code is available as dual-licensing*
+   
