@@ -1,9 +1,9 @@
-What Xsd2Code community edition can do ?
+*What Xsd2Code community edition can do ?*
 
     Plugin integration for vs 2010, 2012, 2013
     Generate CS, VB code from xsd schema.
     Generate partial class.
-    Support generic and custom collection (List<T>, ObservableCollection<T>, MyCustomCollection<T>).
+    Support generic and custom collection (List<T>...)
     Support automatic properties when no special get or set is required.
     Can generate WCF attributes (DataContract/DataMember).
     Implement INotifyPropertyChanged for enable DataBinding.
@@ -14,3 +14,6 @@ What Xsd2Code community edition can do ?
 
 *xsd2code is available as dual-licensing*
    
+    xsd2code++ (www.xsd2code.com[www.xsd2code.com])
+    Paid version with additional features for developers and business customers working on commercial projects. (Vs 2010 to Vs 2015)
+    xsd2code community edition (here on codeplex) 
